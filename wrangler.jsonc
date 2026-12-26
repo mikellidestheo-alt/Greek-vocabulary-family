@@ -1,0 +1,15 @@
+// Cloudflare: serves this game at monsters.historygamesroom.com
+{
+  "name": "monsters",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "monsters.historygamesroom.com",
+      "custom_domain": true
+    }
+  ],
+  "assets": {
+    "directory": "."
+  }
+}
