@@ -388,7 +388,8 @@ function welcome() {
     h('h1', {}, 'Καλώς ήρθες!'),
     h('p', {}, 'Welcome! I’m Floufi, and these are the plush monsters. Let’s learn the Greek words for your family, the numbers, and lots of things you meet in town: the bakery, school, clothes, pets, food and more. What’s your name?'),
     input,
-    h('button', { class: 'btn', type: 'button', onclick: done }, 'Let’s go!')));
+    h('button', { class: 'btn', type: 'button', onclick: done }, 'Let’s go!'),
+    h('a', { href: 'https://historygamesroom.com/games/monster-family-greek', style: 'color:inherit;text-decoration:underline;text-underline-offset:4px;display:inline-block;padding:11px 6px' }, 'About this game')));
   document.body.append(dlg);
   setTimeout(() => input.focus(), 50);
 }
